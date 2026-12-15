@@ -1,3 +1,7 @@
-# Git LFS tracking for binary outputs in timesfm-forecasting skill
-timesfm-forecasting/**/*.png filter=lfs diff=lfs merge=lfs -text
-timesfm-forecasting/**/*.gif filter=lfs diff=lfs merge=lfs -text
+# Binary outputs in the timesfm-forecasting skill.
+# These are committed directly as Git blobs (~1.6 MB total), NOT via Git LFS.
+# Do not add `filter=lfs` here unless the images are also migrated with
+# `git lfs migrate import` and an LFS endpoint is configured — otherwise the
+# clean filter rewrites them to 131-byte pointers with nowhere to resolve.
+timesfm-forecasting/**/*.png binary
+timesfm-forecasting/**/*.gif binary
